@@ -1,3 +1,3 @@
 Made & Maintained by the Totems+ Team
 
-[The Iceburg](https://twitter.com/theiceburg21)
+Totems+ is a product of [The Iceburg](https://twitter.com/theiceburg21)
