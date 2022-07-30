@@ -1,1 +1,1 @@
-Made by the Totems+ Team - Ormatist + Dockuin
+Made & Maintained by the Totems+ Team
