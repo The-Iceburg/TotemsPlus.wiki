@@ -8,6 +8,8 @@
 
   - [Animations](https://github.com/The-Iceburg/TotemsPlus/wiki/Animations)
 
+  - [Resize](https://github.com/The-Iceburg/TotemsPlus/wiki/Resiz)
+
 - [MCCMD](https://github.com/The-Iceburg/TotemsPlus/wiki/Minecraft-Custom-Model-Data)
 
   - [Documentation](https://github.com/The-Iceburg/TotemsPlus/wiki/Documentation)
@@ -17,3 +19,11 @@
   - [Animations](https://github.com/The-Iceburg/TotemsPlus/wiki/Animations)
 
   - [Advancements](https://github.com/The-Iceburg/TotemsPlus/wiki/Advancements)
+
+  - [Resize](https://github.com/The-Iceburg/TotemsPlus/wiki/Resize)
+
+- [MCRTX](https://github.com/The-Iceburg/TotemsPlus/wiki/MCRTX)
+
+  - [Animations](https://github.com/The-Iceburg/TotemsPlus/wiki/Animations)
+
+  - [Resize](https://github.com/The-Iceburg/TotemsPlus/wiki/Resize)
